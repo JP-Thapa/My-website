@@ -1,0 +1,1160 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="robots" content="index,follow" />
+  <title>Jeevan Thapa — Environmental Expert</title>
+
+  <!-- Meta -->
+  <meta name="description" content="Jeevan Thapa — Environmental expert in solid waste management, policy & planning, research, and capacity building." />
+  <meta name="theme-color" content="#2E7D32">
+  <link rel="canonical" href="https://example.com/" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%232E7D32'/%3E%3Cpath d='M28 58c10-6 20-22 22-34 2 12 10 22 22 28-10 6-20 22-22 34-2-12-10-22-22-28Z' fill='white'/%3E%3C/svg%3E"/>
+
+  <!-- Social -->
+  <meta property="og:title" content="Jeevan Thapa — Environmental Expert" />
+  <meta property="og:description" content="Solid waste systems, policy & planning, research, capacity building." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="j35.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Performance hints -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="dns-prefetch" href="//cdn.jsdelivr.net">
+  <link rel="dns-prefetch" href="//cdnjs.cloudflare.com">
+  <link rel="preload" as="image" href="j35.jpg" fetchpriority="high"/>
+
+  <!-- Bootstrap & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    :root{
+      --earthy:#2E7D32; --ocean:#01579B;
+      --bg:#F6F8F5; --ink:#0b1220; --muted:#48525a; --card:#fff; --line:#e3ebe4; --radius:.9rem;
+      --shadow:0 8px 24px rgba(0,0,0,.08);
+      --container:1080px; --btn-ink:#ffffff;
+      --link:#0b63c7; --link-hover:#094f9f;
+
+      /* Softer, more transparent caption glass */
+      --cap-bg: linear-gradient(135deg, rgba(20,115,80,.08) 0%, rgba(1,87,155,.06) 100%);
+      --cap-ring: rgba(255,255,255,.08);
+      --cap-blur: 24px;
+
+      /* Auto-sizing caption: set only a max width cap */
+      --cap-max: min(760px, 92vw);
+
+      --hero-h: 56vh; --hero-h-lg: 64vh; --hero-min: 460px;
+    }
+    @media (max-width: 576px){
+      :root{ --cap-max: 92vw; }
+    }
+
+    [data-theme="dark"]{
+      --bg:#0b0f14; --ink:#f1f6fb; --muted:#c9d6e2; --card:#121821; --line:#273440;
+      --shadow:0 10px 30px rgba(0,0,0,.55);
+      --link:#b6d6ff; --link-hover:#e1f0ff;
+      /* Slightly stronger glass in dark for readability while still airy */
+      --cap-bg: linear-gradient(135deg, rgba(20,115,80,.14) 0%, rgba(1,87,155,.12) 100%);
+      --cap-ring: rgba(255,255,255,.10);
+    }
+
+    html{ scroll-behavior:smooth }
+    body{
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      background:var(--bg); color:var(--ink); line-height:1.65; font-size:16px; margin:0;
+      text-rendering:optimizeLegibility; -webkit-font-smoothing:antialiased;
+    }
+    img{ max-width:100%; height:auto; display:block }
+    a{ text-decoration:none; color:var(--link) }
+    a:hover{ text-decoration:underline; color:var(--link-hover) }
+    .container-narrow{ max-width:var(--container) }
+    :focus-visible{ outline:3px solid var(--ocean); outline-offset:2px; border-radius:.4rem }
+
+    h1{ font-size:clamp(2rem,3.2vw,3.1rem); font-weight:900; letter-spacing:.2px; line-height:1.1 }
+    h2,h3{ font-weight:900; letter-spacing:.15px }
+    h2{ font-size:clamp(1.55rem,2.2vw,2.05rem) }
+    h3{ font-size:clamp(1.25rem,2vw,1.6rem) }
+    .lead{ font-size:1.06rem; color:var(--muted) }
+    [data-theme="dark"] .lead{ color:#d7e3ee }
+
+    .btn-success{ background:var(--earthy); border-color:var(--earthy); color:var(--btn-ink) }
+    .btn-success:hover,.btn-success:focus{ background:#256b2a; border-color:#256b2a; color:var(--btn-ink) }
+    .btn-light{ color:#0b1220 }
+    .btn.loading{ pointer-events:none; opacity:.7; position:relative }
+    .btn.loading::after{ content:""; position:absolute; inset:auto 8px 8px auto; width:14px; height:14px; border:2px solid currentColor; border-right-color:transparent; border-radius:50%; animation:spin .7s linear infinite }
+    @keyframes spin{ to{ transform:rotate(360deg) } }
+    .badge.text-bg-light{ background:#eef5ef; color:#1f2a2e }
+    [data-theme="dark"] .badge.text-bg-light{ background:#2b3a42; color:#e6edf3 }
+
+    .navbar{ background:var(--earthy); transition: box-shadow .2s ease }
+    .navbar.scrolled{ box-shadow:0 10px 20px rgba(0,0,0,.12) }
+    .navbar .nav-link{ color:#fff !important; font-weight:600; opacity:.92 }
+    .navbar .nav-link:hover,.navbar .nav-link.active{ opacity:1; background:rgba(255,255,255,.12); border-radius:.375rem }
+    .navbar-brand{ color:#fff !important; font-weight:800; letter-spacing:.2px }
+    .navbar-toggler{ border-color:rgba(255,255,255,.35) }
+
+    /* ===== Hero (carousel) ===== */
+    header.hero{ position:relative; color:#fff; isolation:isolate; }
+    #heroCarousel.no-animate .carousel-item{ transition:none !important }
+    #heroCarousel .carousel-item{
+      position:relative; background:
+      radial-gradient(900px 420px at 70% 20%, transparent 0 60%, rgba(0,0,0,.18) 82% 100%),
+      linear-gradient(180deg, rgba(6,18,8,.18), rgba(1,25,45,.16));
+    }
+    #heroCarousel .carousel-item::after{
+      content:""; position:absolute; inset:60% 0 0 0;
+      background:linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,.26) 45%, rgba(0,0,0,.52) 100%);
+      pointer-events:none;
+    }
+    #heroCarousel .carousel-item.fallback{ min-height:var(--hero-h); min-height:clamp(var(--hero-min), var(--hero-h), var(--hero-h-lg)); background:
+      linear-gradient(180deg,#234d25,#0f2a47); }
+    #heroCarousel .carousel-item img{
+      width:100%; height:var(--hero-h); min-height:var(--hero-min);
+      object-fit:cover; object-position:center;
+      filter:brightness(1.06) contrast(1.05);
+      background:#000;
+    }
+    @media (min-width:992px){ #heroCarousel .carousel-item img{ height:var(--hero-h-lg) } }
+    .carousel-indicators [data-bs-target]{ width:10px; height:10px; border-radius:50% }
+    .carousel-control-prev,.carousel-control-next{ width:10% }
+
+    /* Elegant CAPTION — AUTO SIZE TO TEXT + more transparent glass */
+    .carousel-caption{
+      position:absolute; left:0; right:0; bottom:0;
+      padding:0 1rem calc(1rem + env(safe-area-inset-bottom));
+      display:flex; justify-content:center; align-items:flex-end;
+      text-align:center; pointer-events:none;
+    }
+    .caption-box{
+      /* auto width/height by content, with a sensible max */
+      display:inline-grid; place-items:center; gap:.35rem;
+      max-width:var(--cap-max);
+      width:fit-content; /* modern browsers */
+      padding:1rem 1.15rem;
+      border-radius:.95rem;
+
+      /* airy, elegant glass */
+      background: var(--cap-bg);
+      backdrop-filter: blur(var(--cap-blur)) saturate(116%);
+      -webkit-backdrop-filter: blur(var(--cap-blur)) saturate(116%);
+      border:1px solid var(--cap-ring);
+      box-shadow:0 16px 36px rgba(0,0,0,.22);
+      color:rgba(255,255,255,.94);
+      text-shadow:0 2px 4px rgba(0,0,0,.16);
+
+      pointer-events:auto;
+      position:relative; animation:capIn .6s ease both;
+      text-align:center;
+    }
+    /* fallback where fit-content unsupported */
+    @supports not (width: fit-content){
+      .caption-box{ display:inline-block; width:auto }
+    }
+    .caption-box::before{
+      content:""; position:absolute; inset:0; border-radius:inherit;
+      background: linear-gradient(180deg, rgba(255,255,255,.07), transparent 42%);
+      mix-blend-mode:soft-light; pointer-events:none;
+    }
+    .caption-box h1{
+      margin:0; line-height:1.12; letter-spacing:.2px; color:#fff; font-weight:800;
+      font-size:clamp(1.35rem, 2.4vw, 1.9rem);
+      text-wrap:balance; /* nicer breaks on headings */
+    }
+    .caption-box p{
+      margin:0; opacity:.96; font-weight:600;
+      font-size:clamp(.92rem, 1.15vw, 1.05rem);
+      max-width: 60ch;
+      text-wrap:pretty;
+    }
+    @keyframes capIn{ from{ transform:translateY(10px); opacity:.0 } to{ transform:none; opacity:1 } }
+
+    /* Sections */
+    section{ padding:clamp(2rem,5vw,4rem) 1rem }
+    .section-title{ font-weight:900; color:var(--earthy); margin-bottom:.5rem; display:inline-block; position:relative; padding-bottom:.25rem }
+    .section-title::after{ content:""; position:absolute; left:0; bottom:0; height:3px; width:72px; background:linear-gradient(90deg,var(--earthy),var(--ocean)); border-radius:999px }
+
+    /* Extra spacing between Expertise title and cards */
+    #expertise #svcGrid{ margin-top: 1rem; }
+
+    .muted-small{ color:var(--muted) }
+    [data-theme="dark"] .muted-small{ color:#b9c7d4 }
+    .card-glass{ background:var(--card); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); transition:transform .15s ease, box-shadow .15s ease, border-color .15s ease }
+    .card-glass:hover{ transform:translateY(-2px); border-color:#d9e7da }
+    [data-theme="dark"] .card-glass:hover{ border-color:#2a3b44 }
+
+    #about .about-text p{ margin-bottom:.8rem }
+    .avatar{ border-radius:1rem; box-shadow:var(--shadow) }
+
+    .svc{ display:flex; gap:.75rem }
+    .svc i{ font-size:1.25rem; color:var(--earthy) }
+    .svc h5{ font-weight:800; margin-bottom:.25rem }
+    .svc ul{ margin:0; padding-left:1.1rem }
+    .svc li{ margin:.15rem 0 }
+
+    /* Primary “Work with me” button */
+    .btn-cta{
+      position:relative;
+      background:linear-gradient(135deg, #2E7D32, #0a7b5e);
+      background-size:200% 200%;
+      background-position:0% 50%;
+      color:#fff; border:0;
+      padding:.82rem 1.05rem; border-radius:999px; font-weight:800; letter-spacing:.2px;
+      box-shadow:0 14px 28px rgba(46,125,50,.26), inset 0 0 0 1px rgba(255,255,255,.22);
+      display:inline-flex; align-items:center; gap:.55rem; text-decoration:none !important;
+      transition:transform .18s ease, filter .18s ease, box-shadow .18s ease, background-position .35s ease;
+      will-change: transform, filter, box-shadow, background-position;
+    }
+    .btn-cta::after{
+      content:""; position:absolute; inset:0;
+      background:linear-gradient(100deg, transparent 0 45%, rgba(255,255,255,.28) 50%, transparent 55% 100%);
+      border-radius:inherit; transform:translateX(-120%); transition:transform .6s ease; pointer-events:none;
+    }
+    .btn-cta:hover, .btn-cta:focus{
+      transform:translateY(-1px);
+      filter:brightness(1.05);
+      background-position:100% 50%;
+      box-shadow:0 18px 34px rgba(46,125,50,.32), inset 0 0 0 1px rgba(255,255,255,.28)
+    }
+    .btn-cta:hover::after, .btn-cta:focus::after{ transform:translateX(120%) }
+    .btn-cta i{ font-size:1rem }
+
+    /* Timeline */
+    .timeline{ position:relative; margin-left:.5rem }
+    .timeline::before{ content:""; position:absolute; left:18px; top:0; bottom:0; width:2px; background:linear-gradient(#e0e0e0,#bdbdbd) }
+    [data-theme="dark"] .timeline::before{ background:linear-gradient(#2b3a42,#41525b) }
+    .timeline-item{ position:relative; padding-left:3rem; margin-bottom:1rem }
+    .timeline-item::before{ content:""; position:absolute; left:10px; top:.55rem; width:14px; height:14px; border-radius:50%; background:#fff; border:3px solid var(--earthy); box-shadow:0 0 0 3px rgba(46,125,50,.12) }
+    [data-theme="dark"] .timeline-item::before{ background:#0b0f14; box-shadow:none }
+    .timeline-meta{ font-size:.92rem; color:var(--muted) }
+    .timeline-head{ display:flex; gap:1rem; align-items:start; justify-content:space-between; flex-wrap:wrap }
+
+    /* Testimonials */
+    .testimonial-quote{ background:#e8f5e9; border:1px solid #c9e6cb; border-left:4px solid var(--earthy); padding:1rem 1.25rem; border-radius:.8rem; display:flex; flex-direction:column; justify-content:center }
+    [data-theme="dark"] .testimonial-quote{ background:#14311a; border-color:#294b2d }
+    .testimonial-wrap{ display:grid; grid-template-columns:auto 1fr; gap:1rem; align-items:center }
+    @media (max-width:576px){ .testimonial-wrap{ grid-template-columns:1fr } }
+    .testimonial-avatar{ width:144px; height:144px; border-radius:50%; object-fit:cover; box-shadow:var(--shadow); border:3px solid #fff; display:block; }
+    #testimonials .testimonial-card:nth-of-type(even) .testimonial-wrap{ grid-template-columns:1fr auto }
+    #testimonials .testimonial-card:nth-of-type(even) .testimonial-avatar{ order:2 }
+    #testimonials .testimonial-card:nth-of-type(even) .testimonial-quote{ order:1; text-align:right }
+    @media (max-width:576px){
+      #testimonials .testimonial-card:nth-of-type(even) .testimonial-quote{ text-align:left }
+    }
+
+    /* Gallery */
+    .equal-col{ display:flex; flex-direction:column; height:100% }
+    #gallery{ overflow:auto }
+    .gallery-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:8px }
+    @media (min-width:768px){ .gallery-grid{ grid-template-columns:repeat(3,1fr) } }
+    .gallery-item{ width:100%; aspect-ratio:16/9; object-fit:cover; cursor:zoom-in; border-radius:.6rem; transition:transform .15s ease, box-shadow .15s ease }
+    .gallery-item:hover{ transform:scale(1.01); box-shadow:0 6px 16px rgba(0,0,0,.12) }
+
+    /* Lightbox */
+    .lightbox-stage{ display:flex; align-items:center; justify-content:center; min-height:calc(100vh - 64px); }
+    .lightbox-img{ max-width:100%; max-height:100vh; cursor:zoom-in; transition: transform .12s ease; }
+    .lightbox-img.zoomed{ cursor:grab; }
+
+    footer{ background:var(--earthy); color:#fff; text-align:center; padding:1.1rem; margin-top:3rem }
+    #backToTop{ position:fixed; bottom:24px; right:24px; width:56px; height:56px; border-radius:50%; display:flex; align-items:center; justify-content:center; opacity:0; pointer-events:none; transition:opacity .2s ease, transform .2s ease; z-index:1000; background:var(--earthy); border-color:var(--earthy); color:#fff }
+    #backToTop.show{ opacity:1; pointer-events:auto }
+
+    /* ===== Side CTAs (desktop only) ===== */
+    #expertise{ position:relative }
+    .side-cta{
+      position:absolute; z-index:5;
+      background:linear-gradient(135deg, #2E7D32, #0a7b5e); color:#fff;
+      border:1px solid rgba(255,255,255,.18); padding:.6rem .4rem; width:50px;
+      font-weight:800; letter-spacing:.03em; writing-mode:vertical-rl; text-orientation:mixed;
+      box-shadow:0 14px 28px rgba(46,125,50,.28); opacity:0; pointer-events:none;
+      transition:opacity .18s ease, transform .18s ease, background .2s ease, height .18s ease;
+      display:flex; align-items:center; justify-content:center; border-radius:.7rem;
+      text-decoration:none !important;
+    }
+    .side-cta::after{ content:"\f061"; font-family:"Font Awesome 6 Free"; font-weight:900; margin-top:.35rem; }
+    .side-cta:hover{ filter:brightness(1.05); transform:translateY(-1px) }
+    .side-cta.show{ opacity:1; pointer-events:auto }
+    #ctaLeft{ border-radius:.6rem 0 0 .6rem }
+    #ctaRight{ border-radius:0 .6rem .6rem 0 }
+    @media (max-width:991.98px){ .side-cta{ display:none } }
+    .inline-cta{ display:none }
+    @media (max-width:991.98px){ .inline-cta{ display:block; margin-top:.6rem } }
+
+    /* Reading progress */
+    #readingProgress{ position:fixed; inset-inline:0; top:0; height:3px; background:linear-gradient(90deg,#2E7D32,#01579B); transform-origin:left center; transform:scaleX(0); z-index:1200; }
+
+    /* ===== Social icons (logos only) ===== */
+    .social-icons{ display:flex; flex-wrap:wrap; gap:.6rem }
+    .social-icon{
+      --bgc: rgba(255,255,255,.9); --bd: var(--line);
+      width:44px; height:44px; border-radius:999px;
+      display:inline-flex; align-items:center; justify-content:center;
+      border:1px solid var(--bd); background:var(--bgc);
+      transition:transform .15s ease, box-shadow .15s ease, border-color .15s ease, background .15s ease;
+      text-decoration:none !important;
+      box-shadow:var(--shadow); backdrop-filter:saturate(120%) blur(6px);
+    }
+    [data-theme="dark"] .social-icon{ --bgc: rgba(18,24,33,.7) }
+    .social-icon:hover{ transform:translateY(-1px); border-color:#d9e7da }
+    .social-icon i{ font-size:1.1rem }
+    .social-youtube i{ color:#FF0000 }
+    .social-facebook i{ color:#1877F2 }
+    .social-linkedin i{ color:#0A66C2 }
+    .social-x i{ color:#000000 }
+    [data-theme="dark"] .social-x i{ color:#ffffff }
+    .social-instagram i{
+      background:radial-gradient(33% 33% at 25% 110%, #FEDA77 0 40%, transparent 41%),
+                 radial-gradient(45% 45% at 0% 80%, #F58529 0 46%, transparent 47%),
+                 radial-gradient(60% 60% at 90% -10%, #DD2A7B 0 52%, transparent 53%),
+                 radial-gradient(80% 80% at 120% 10%, #8134AF 0 60%, transparent 61%),
+                 radial-gradient(55% 55% at 60% -20%, #515BD4 0 45%, transparent 46%);
+      -webkit-background-clip:text; background-clip:text; color:transparent;
+    }
+
+    /* Floating WhatsApp Chat Button */
+    .chat-button{
+      position:fixed; right:24px; bottom:92px; width:56px; height:56px; border-radius:50%;
+      overflow:hidden; box-shadow:0 8px 24px rgba(0,0,0,.18); z-index:1300
+    }
+    .chat-button img{ width:100%; height:100%; object-fit:cover; border-radius:50% }
+
+    @media (prefers-reduced-motion:reduce){
+      .carousel,.carousel-item,.collapse{ transition:none !important }
+      html{ scroll-behavior:auto }
+    }
+  </style>
+</head>
+<body>
+  <a href="#about" class="visually-hidden-focusable position-absolute top-0 start-0 p-2">Skip to content</a>
+
+  <!-- Reading progress -->
+  <div id="readingProgress" aria-hidden="true"></div>
+
+  <!-- Nav -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top" role="navigation" aria-label="Primary">
+    <div class="container container-narrow">
+      <a class="navbar-brand" href="#" aria-label="Home">Jeevan Thapa</a>
+      <div class="d-flex align-items-center gap-2 order-lg-2">
+        <button id="themeToggle" class="btn btn-sm btn-light" type="button" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      </div>
+      <div class="collapse navbar-collapse order-lg-1" id="navbarNav">
+        <ul class="navbar-nav ms-auto fw-semibold">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#expertise">Expertise & Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects & Experiences</a></li>
+          <li class="nav-item"><a class="nav-link" href="#publications">Publications & Media</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Photo Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Carousel -->
+  <header class="hero">
+    <!-- Custom auto-slide to the RIGHT -->
+    <div id="heroCarousel" class="carousel slide" data-bs-pause="false" data-bs-touch="true" data-bs-wrap="true" data-bs-keyboard="true">
+      <!-- Indicators -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+      </div>
+
+      <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <img src="j35.jpg" alt="Sustainable urban landscape" loading="eager" fetchpriority="high" decoding="async" />
+          <div class="carousel-caption">
+            <div class="caption-box">
+              <h1>Sustainable Urban Development</h1>
+              <p class="mb-0">Policy, planning &amp; implementation to keep cities cleaner and greener.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <img src="m1.jpg" alt="Community engagement in environmental programs" loading="lazy" decoding="async" />
+          <div class="carousel-caption">
+            <div class="caption-box">
+              <h1>Community Engagement</h1>
+              <p class="mb-0">Capacity building and awareness for long-term impact.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <img src="site.jpg" alt="Recycling operations and resource recovery" loading="lazy" decoding="async" />
+          <div class="carousel-caption">
+            <div class="caption-box">
+              <h1>Recycling &amp; Resource Recovery</h1>
+              <p class="mb-0">Designing circular solutions that reduce landfill dependency.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4 (Evidence-Driven Policy) -->
+        <div class="carousel-item">
+          <img src="j52.jpg" alt="Policy and planning session" loading="lazy" decoding="async" />
+          <div class="carousel-caption">
+            <div class="caption-box">
+              <h1>Evidence-Driven Policy</h1>
+              <p class="mb-0">Research and data inform practical environmental policies.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="carousel-item">
+          <img src="j38.jpg" alt="Clean city initiative in action" loading="lazy" decoding="async" />
+          <div class="carousel-caption">
+            <div class="caption-box">
+              <h1>Cleaner Cities</h1>
+              <p class="mb-0">Collaborations that transform urban sanitation and resilience.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Previous">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" aria-label="About Jeevan Thapa">
+    <div class="container container-narrow">
+      <h2 class="section-title" tabindex="-1">About Me</h2>
+      <div class="row align-items-center g-4">
+        <div class="col-md-4 text-center">
+          <img src="my1.jpg" alt="Portrait of Jeevan Thapa" class="avatar" loading="lazy" decoding="async" />
+        </div>
+        <div class="col-md-8 about-text" style="text-align: justify;">
+          <p>Jeevan Thapa is a seasoned environmental specialist with more than two decades of work dedicated to sustainable development in Nepal. His expertise encompasses solid waste management, climate adaptation, tourism, and biodiversity conservation, with a proven record in system design, policy formulation, and the execution of strategies for municipalities and government ministries.</p>
+          <p>Alongside his professional commitments, Mr. Thapa is a guest assistant professor at National College, Kathmandu University—mentoring students, supervising research, and sharing his knowledge of environmental science and policy.</p>
+          <a class="btn btn-outline-success mt-1" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines me-1" aria-hidden="true"></i> <span>View Resume</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Expertise & Services -->
+  <section id="expertise" aria-label="Expertise & Services">
+    <!-- Side CTAs aligned to specific cards (desktop) -->
+    <a id="ctaLeft" class="side-cta" href="#contact" aria-label="Work with me">Work with me</a>
+    <a id="ctaRight" class="side-cta" href="#contact" aria-label="Work with me">Work with me</a>
+
+    <div class="container container-narrow">
+      <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+        <h2 class="section-title mb-0" tabindex="-1">Expertise & Services</h2>
+      </div>
+
+      <div class="row g-3" id="svcGrid">
+        <!-- 1 -->
+        <div class="col-md-6">
+          <div class="card p-3 card-glass h-100 svc-card" id="svcPolicy">
+            <div class="svc">
+              <i class="fa-solid fa-scale-balanced mt-1" aria-hidden="true"></i>
+              <div>
+                <h5>Policy &amp; Planning</h5>
+                <p class="mb-2 muted-small">Bylaws, action plans, and M&amp;E for municipal waste, tourism, and urban development.</p>
+                <ul class="small">
+                  <li>Policy drafting and review</li>
+                  <li>Stakeholder facilitation</li>
+                  <li>Monitoring frameworks</li>
+                </ul>
+                <a class="btn-cta inline-cta" href="#contact"><i class="fa-solid fa-handshake"></i> Work with me</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="col-md-6">
+          <div class="card p-3 card-glass h-100 svc-card">
+            <div class="svc">
+              <i class="fa-solid fa-people-group mt-1" aria-hidden="true"></i>
+              <div>
+                <h5>Education &amp; Capacity Building</h5>
+                <p class="mb-2 muted-small">Targeted training for field teams, community groups, students, bureaucrats, and municipal leaders.</p>
+                <ul class="small">
+                  <li>Workshops and curricula</li>
+                  <li>On-site demonstrations</li>
+                  <li>Toolkits and SOPs</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="col-md-6">
+          <div class="card p-3 card-glass h-100 svc-card">
+            <div class="svc">
+              <i class="fa-solid fa-seedling mt-1" aria-hidden="true"></i>
+              <div>
+                <h5>Consultancy &amp; Advisory</h5>
+                <p class="mb-2 muted-small">Environmental policy, waste systems, ecotourism, urban greenery, climate adaptation.</p>
+                <ul class="small">
+                  <li>Circular economy &amp; waste</li>
+                  <li>Climate &amp; urban greenery</li>
+                  <li>Biodiversity &amp; livelihoods</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="col-md-6">
+          <div class="card p-3 card-glass h-100 svc-card">
+            <div class="svc">
+              <i class="fa-solid fa-globe mt-1" aria-hidden="true"></i>
+              <div>
+                <h5>International Development</h5>
+                <p class="mb-2 muted-small">Driving environmental sustainability &amp; resilience.</p>
+                <ul class="small">
+                  <li>Waste &amp; resilience projects</li>
+                  <li>SDG-aligned collaborations</li>
+                  <li>Climate action expertise</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="col-md-6">
+          <div class="card p-3 card-glass h-100 svc-card">
+            <div class="svc">
+              <i class="fa-solid fa-chart-line mt-1" aria-hidden="true"></i>
+              <div>
+                <h5>Research &amp; Data</h5>
+                <p class="mb-2 muted-small">Policy-oriented research to shape effective decisions.</p>
+                <ul class="small">
+                  <li>Waste &amp; ecotourism studies</li>
+                  <li>Data analysis for policy</li>
+                  <li>Decision-support</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="col-md-6">
+          <div class="card p-3 card-glass h-100 svc-card" id="svcUrban">
+            <div class="svc">
+              <i class="fa-solid fa-city mt-1" aria-hidden="true"></i>
+              <div>
+                <h5>Sustainable Urban Development</h5>
+                <p class="mb-2 muted-small">Sensible planning and practical city solutions.</p>
+                <ul class="small">
+                  <li>Green city planning</li>
+                  <li>Urban greenery advisory</li>
+                  <li>Resource/waste solutions</li>
+                </ul>
+                <a class="btn-cta inline-cta" href="#contact"><i class="fa-solid fa-handshake"></i> Work with me</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects & Experiences -->
+  <section id="projects" aria-label="Projects & Experiences">
+    <div class="container container-narrow">
+      <h2 class="section-title" tabindex="-1">Projects & Experiences</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="card p-3 card-glass">
+            <div class="timeline-meta">May 2023 – Present</div>
+            <div class="timeline-head" data-toggle-head>
+              <div class="timeline-title">Model Resource Recovery Centers — <span class="text-success">Environmental Expert</span>, United Waste Management Pvt. Ltd.</div>
+              <button class="btn btn-sm btn-outline-success details-btn" data-bs-toggle="collapse" data-bs-target="#p1" aria-expanded="false" aria-controls="p1">Read more</button>
+            </div>
+            <div id="p1" class="collapse mt-2" tabindex="-1">Design and advisory for resource recovery centers; operations and business modelling in Gaindakot Municipality.</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="card p-3 card-glass">
+            <div class="timeline-meta">June 2012 – Present</div>
+            <div class="timeline-head" data-toggle-head>
+              <div class="timeline-title">Academic Teaching &amp; Guidance — <span class="text-success">Guest Assistant Professor</span>, National College, KU</div>
+              <button class="btn btn-sm btn-outline-success details-btn" data-bs-toggle="collapse" data-bs-target="#p2" aria-expanded="false" aria-controls="p2">Read more</button>
+            </div>
+            <div id="p2" class="collapse mt-2" tabindex="-1">Lectures, supervision of case studies and theses, and environment-related activities.</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="card p-3 card-glass">
+            <div class="timeline-meta">Aug 2017 – Present</div>
+            <div class="timeline-head" data-toggle-head>
+              <div class="timeline-title">Municipal Solid Waste Management — <span class="text-success">Environmental Expert</span>, Enrich Nepal Pvt. Ltd.</div>
+              <button class="btn btn-sm btn-outline-success details-btn" data-bs-toggle="collapse" data-bs-target="#p3" aria-expanded="false" aria-controls="p3">Read more</button>
+            </div>
+            <div id="p3" class="collapse mt-2" tabindex="-1">Developed resource recovery centers and sustainable waste management business models across multiple municipalities in Nepal.</div>
+          </div>
+        </div>
+
+        <!-- Collapsible remainder -->
+        <div class="collapse" id="moreProjects">
+          <div class="timeline-item"><div class="card p-3 card-glass">
+            <div class="timeline-meta">Jan 2016 – May 2016</div>
+            <div class="timeline-head" data-toggle-head>
+              <div class="timeline-title">Climate Finance Initiatives — <span class="text-success">Consultant</span>, EECDRM/UNDP Nepal</div>
+              <button class="btn btn-sm btn-outline-success details-btn" data-bs-toggle="collapse" data-bs-target="#p4">Read more</button>
+            </div>
+            <div id="p4" class="collapse mt-2" tabindex="-1">Coordinated climate finance governance, GCF readiness, and NAPs integration.</div>
+          </div></div>
+
+          <div class="timeline-item"><div class="card p-3 card-glass">
+            <div class="timeline-meta">2014 – 2017</div>
+            <div class="timeline-head" data-toggle-head>
+              <div class="timeline-title">SMRITI BRICHHYA Plantation — <span class="text-success">Environmental Expert</span>, YONSED &amp; partners</div>
+              <button class="btn btn-sm btn-outline-success details-btn" data-bs-toggle="collapse" data-bs-target="#p5">Read more</button>
+            </div>
+            <div id="p5" class="collapse mt-2" tabindex="-1">Enhanced carbon sequestration via plantation in 12 districts.</div>
+          </div></div>
+
+          <div class="timeline-item"><div class="card p-3 card-glass">
+            <div class="timeline-meta">2013 – 2014</div>
+            <div class="timeline-head" data-toggle-head>
+              <div class="timeline-title">GEF Stakeholders Workshops — <span class="text-success">Coordinator</span>, YONSED &amp; Ministry of Finance</div>
+              <button class="btn btn-sm btn-outline-success details-btn" data-bs-toggle="collapse" data-bs-target="#p6">Read more</button>
+            </div>
+            <div id="p6" class="collapse mt-2" tabindex="-1">Coordinated national workshops and inter-agency cooperation.</div>
+          </div></div>
+
+          <div class="timeline-item"><div class="card p-3 card-glass">
+            <div class="timeline-meta">2010 – 2011</div>
+            <div class="timeline-head" data-toggle-head>
+              <div class="timeline-title">AHEAD Project (South Asia) — <span class="text-success">Regional Consultant</span>, DISVI International</div>
+              <button class="btn btn-sm btn-outline-success details-btn" data-bs-toggle="collapse" data-bs-target="#p7">Read more</button>
+            </div>
+            <div id="p7" class="collapse mt-2" tabindex="-1">Technical support for reproductive health &amp; climate funding across India, Pakistan, Nepal.</div>
+          </div></div>
+
+          <div class="timeline-item"><div class="card p-3 card-glass">
+            <div class="timeline-meta">2007 – 2014</div>
+            <div class="timeline-head" data-toggle-head>
+              <div class="timeline-title">ENVIRON VISION — <span class="text-success">Team Leader</span>, YONSED/UNDP/GEF/SGP</div>
+            </div>
+            <div id="p8" class="mt-2" tabindex="-1">National advocacy; leadership, risk analysis, and stakeholder coordination.</div>
+          </div></div>
+
+          <div class="timeline-item"><div class="card p-3 card-glass">
+            <div class="timeline-meta">2006 – 2007</div>
+            <div class="timeline-head" data-toggle-head>
+              <div class="timeline-title">Solid Waste Management — <span class="text-success">Programme Coordinator</span>, Dhulikhel Municipality &amp; YONSED</div>
+            </div>
+            <div id="p9" class="mt-2" tabindex="-1">Events, workshops, and monitoring.</div>
+          </div></div>
+
+          <div class="timeline-item"><div class="card p-3 card-glass">
+            <div class="timeline-meta">Apr – Jun 2004</div>
+            <div class="timeline-head" data-toggle-head>
+              <div class="timeline-title">Air Pollution Workshop — <span class="text-success">Coordinator</span>, EPSAN &amp; MoPE</div>
+            </div>
+            <div id="p10" class="mt-2" tabindex="-1">Awareness workshops in Kathmandu Valley.</div>
+          </div></div>
+        </div>
+
+        <div class="text-center mt-2">
+          <button class="btn btn-outline-success btn-sm" data-bs-toggle="collapse" data-bs-target="#moreProjects" aria-expanded="false" aria-controls="moreProjects" id="toggleMore">View more</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications & Media -->
+  <section id="publications" aria-label="Publications & Media">
+    <div class="container container-narrow">
+      <h2 class="section-title">Publications & Media</h2>
+
+      <div class="row g-3 row-cols-1 row-cols-md-2">
+        <div class="col">
+          <div class="card p-3 card-glass pub-card">
+            <div class="d-flex align-items-center gap-2 mb-2"><i class="fa-solid fa-newspaper" aria-hidden="true"></i><h3 class="h5 m-0">Press &amp; Media</h3></div>
+            <div class="pub-body">
+              <div class="pub-first">
+                <span class="fw-semibold">Waste to Resource: Transforming Nepal’s Cities</span>
+                <span class="badge text-bg-light ms-1">2022</span>
+                <div class="muted-small">Kantipur National Daily — Article</div>
+              </div>
+              <div class="pub-extra collapse" id="pressMore">
+                <ul class="mt-2 mb-0 small"></ul>
+              </div>
+            </div>
+            <button class="btn btn-sm btn-outline-success pub-toggle" data-bs-toggle="collapse" data-bs-target="#pressMore" aria-controls="pressMore" aria-expanded="false">View more</button>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card p-3 card-glass pub-card">
+            <div class="d-flex align-items-center gap-2 mb-2"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i><h3 class="h5 m-0">Presentations &amp; Speeches</h3></div>
+            <div class="pub-body">
+              <div class="pub-first">
+                <span class="fw-semibold">Innovative Approaches to Municipal Waste Management</span>
+                <span class="badge text-bg-light ms-1">2021</span>
+                <div class="muted-small">National Review Workshop of GEF Projects — MoF, Kathmandu</div>
+              </div>
+              <div class="pub-extra collapse" id="talksMore">
+                <ul class="mt-2 mb-0 small">
+                  <li>Eco-Tourism for Local Livelihood &amp; Biodiversity Conservation — MoFALD &amp; YONSED Nepal</li>
+                  <li>Promoting Urban Forestry in Nepal — MoFALD (GoN) &amp; 12 municipalities</li>
+                </ul>
+              </div>
+            </div>
+            <button class="btn btn-sm btn-outline-success pub-toggle" data-bs-toggle="collapse" data-bs-target="#talksMore" aria-controls="talksMore" aria-expanded="false">View more</button>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card p-3 card-glass pub-card">
+            <div class="d-flex align-items-center gap-2 mb-2"><i class="fa-solid fa-file-lines" aria-hidden="true"></i><h3 class="h5 m-0">Reports &amp; Policy</h3></div>
+            <div class="pub-body">
+              <div class="pub-first">
+                <span class="fw-semibold">Green Climate Readiness Programme — Project Document</span>
+                <span class="badge text-bg-light ms-1">2015</span>
+                <div class="muted-small">Team member — UNDP Nepal</div>
+              </div>
+              <div class="pub-extra collapse" id="rpMore">
+                <ul class="mt-2 mb-0 small">
+                  <li>Post-Disaster Recovery Framework (2018) — Team member, UNDP Nepal</li>
+                  <li>Baseline Study of Ecotourism Sites, Dang (2008) — Team Lead, DDC Dang</li>
+                  <li>Baseline Study on Waste Segregation Practices (2020) — Municipalities of Nepal</li>
+                  <li>Integrated Tourism Development Plan — Pyuthan (2015)</li>
+                  <li>Integrated 5-Year Dev. Plan with GIS — Multiple municipalities (2015)</li>
+                </ul>
+              </div>
+            </div>
+            <button class="btn btn-sm btn-outline-success pub-toggle" data-bs-toggle="collapse" data-bs-target="#rpMore" aria-controls="rpMore" aria-expanded="false">View more</button>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card p-3 card-glass pub-card">
+            <div class="d-flex align-items-center gap-2 mb-2"><i class="fa-solid fa-microphone-lines" aria-hidden="true"></i><h3 class="h5 m-0">Talks &amp; Interviews</h3></div>
+            <div class="pub-body">
+              <div class="pub-first">
+                <span class="fw-semibold">Eco-Tourism for Local Livelihood &amp; Biodiversity</span>
+                <div class="muted-small">Policy dialogues — MoFALD (GoN) &amp; YONSED Nepal</div>
+              </div>
+              <div class="pub-extra collapse" id="tiMore">
+                <ul class="mt-2 mb-0 small"></ul>
+              </div>
+            </div>
+            <button class="btn btn-sm btn-outline-success pub-toggle" data-bs-toggle="collapse" data-bs-target="#tiMore" aria-controls="tiMore" aria-expanded="false">View more</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" aria-label="Testimonials">
+    <div class="container container-narrow">
+      <h2 class="section-title">Testimonials</h2>
+
+      <div class="card p-3 card-glass mb-3 testimonial-card">
+        <div class="testimonial-wrap">
+          <img class="testimonial-avatar" src="D.jpg" alt="Portrait of Mr. Dinesh Thapaliya" loading="lazy">
+          <div class="testimonial-quote">
+            <p class="mb-2"><em>“Jeevan Thapa is an exceptional environmental professional whose expertise in solid waste management and project leadership is unparalleled...”</em></p>
+            <p class="mb-0"><strong>— Mr. Dinesh Thapaliya, Former Secretary of MoFAGA &amp; Chief Election Commissioner (GoN)</strong></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card p-3 card-glass testimonial-card">
+        <div class="testimonial-wrap">
+          <img class="testimonial-avatar" src="M.jpg" alt="Portrait of Prof. Dr. Madan Koirala" loading="lazy">
+          <div class="testimonial-quote">
+            <p class="mb-2"><em>“I have had the pleasure of witnessing Jeevan Thapa’s impressive contributions in the field of environment and development over the past decade...”</em></p>
+            <p class="mb-0"><strong>— Prof. Dr. Madan Koirala, Tribhuvan University, Nepal</strong></p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact & Gallery -->
+  <section id="contact" aria-label="Contact">
+    <div class="container container-narrow">
+      <h2 class="section-title">Contact</h2>
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-6 d-flex">
+          <div class="card p-4 card-glass equal-col flex-fill" id="contactCard">
+            <form id="contactForm" novalidate>
+              <input type="text" name="_guard" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <div class="mb-3"><label class="form-label" for="contactName">Your name</label><input class="form-control" id="contactName" name="name" autocomplete="name" required><div class="invalid-feedback">Please enter your name.</div></div>
+              <div class="mb-3"><label class="form-label" for="contactEmail">Email</label><input class="form-control" type="email" id="contactEmail" name="email" autocomplete="email" required><div class="invalid-feedback">Please enter a valid email.</div></div>
+              <div class="mb-3"><label class="form-label" for="contactSubject">Subject</label><input class="form-control" id="contactSubject" name="subject" required><div class="invalid-feedback">Please add a subject.</div></div>
+              <div class="mb-3"><label class="form-label" for="contactMessage">Message</label><textarea class="form-control" id="contactMessage" name="message" rows="4" required></textarea><div class="invalid-feedback">Please write a message.</div></div>
+              <div class="d-flex gap-2 flex-wrap">
+                <button class="btn btn-success" type="submit">Send Message</button>
+                <a class="btn btn-outline-success" href="mailto:jeevan@example.com?subject=Inquiry%20from%20website">Email directly</a>
+              </div>
+            </form>
+            <div id="contactStatus" class="mt-3" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 d-flex">
+          <div class="card p-4 card-glass equal-col flex-fill">
+            <h3 class="h5">Office &amp; Availability</h3>
+            <p class="muted-small">Based in Budhanilkantha, Kathmandu, Nepal. Available for national &amp; international services and short-term consultancies. Typical engagements: 2–8 weeks.</p>
+
+            <h3 class="h6 mt-2">Follow me:</h3>
+            <!-- ICONS ONLY -->
+            <div class="social-icons mb-3">
+              <a class="social-icon social-youtube" href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">
+                <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+              </a>
+              <a class="social-icon social-facebook" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">
+                <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+              </a>
+              <a class="social-icon social-linkedin" href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+              </a>
+              <a class="social-icon social-x" href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter / X" title="X">
+                <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+              </a>
+              <a class="social-icon social-instagram" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+              </a>
+            </div>
+
+            <h3 class="h5 mb-2" id="galleryHeading">Photo Gallery</h3>
+            <div id="gallery">
+              <div class="gallery-grid" aria-labelledby="galleryHeading">
+                <img class="gallery-item" src="s9.jpg" alt="Inauguration of SMRITI BRIKSHYA program" loading="lazy">
+                <img class="gallery-item" src="6.jpg" alt="Planning waste management site" loading="lazy">
+                <img class="gallery-item" src="s6.jpg" alt="Community session" loading="lazy">
+                <img class="gallery-item" src="s3.jpg" alt="Live TV Program" loading="lazy">
+                <img class="gallery-item" src="5.jpg" alt="Comparative positive changes" loading="lazy">
+                <img class="gallery-item" src="a5.jpg" alt="Partnering with Nepal Police" loading="lazy">
+              </div>
+            </div>
+            <a class="btn btn-sm btn-outline-secondary mt-2" href="https://www.flickr.com/" target="_blank" rel="noopener">More on Flickr →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp Chat Button -->
+  <a id="chatButton" class="chat-button" title="Chat on WhatsApp" aria-label="Chat on WhatsApp"
+     href="https://wa.me/?text=Hello%20Jeevan%2C%20I%27m%20contacting%20you%20from%20your%20website." target="_blank" rel="noopener">
+    <img src="chat1.jpg" alt="Chat on WhatsApp" loading="lazy" decoding="async" width="112" height="112">
+  </a>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="btn btn-success" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
+
+  <!-- Lightbox Modal -->
+  <div class="modal fade" id="lightboxModal" tabindex="-1" aria-hidden="true" aria-label="Photo lightbox">
+    <div class="modal-dialog modal-dialog-centered modal-fullscreen">
+      <div class="modal-content" style="background:#000">
+        <div class="modal-body p-0 lightbox-stage">
+          <img id="lightboxImage" src="" alt="Gallery large view" class="lightbox-img" />
+        </div>
+        <div class="modal-footer border-0 justify-content-between">
+          <span class="text-white small" id="lightboxCaption"></span>
+          <div class="d-flex gap-2">
+            <button type="button" class="btn btn-light btn-sm" id="lightboxPrev" title="Previous (←)"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+            <button type="button" class="btn btn-light btn-sm" id="lightboxNext" title="Next (→)"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+            <button type="button" class="btn btn-light btn-sm" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer><div class="container container-narrow small">© <span id="year"></span> Jeevan Thapa | Environmental Expert</div></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script>
+  document.addEventListener('DOMContentLoaded', function(){
+    'use strict';
+    const $  = (sel, root=document) => root.querySelector(sel);
+    const $$ = (sel, root=document) => Array.from(root.querySelectorAll(sel));
+
+    // Year
+    $('#year').textContent = new Date().getFullYear();
+
+    // Theme toggle
+    const themeKey='theme'; const prefersDark=window.matchMedia('(prefers-color-scheme: dark)');
+    function applyTheme(v){ document.documentElement.setAttribute('data-theme', v==='dark'?'dark':'light'); }
+    applyTheme(localStorage.getItem(themeKey) || (prefersDark.matches?'dark':'light'));
+    $('#themeToggle')?.addEventListener('click', ()=>{
+      const isDark=document.documentElement.getAttribute('data-theme')==='dark';
+      const next=isDark?'light':'dark'; localStorage.setItem(themeKey,next); applyTheme(next);
+    });
+
+    // Reading progress + navbar shadow
+    const progressEl = $('#readingProgress');
+    function updateProgress(){
+      const s=window.scrollY||document.documentElement.scrollTop;
+      const d=document.documentElement.scrollHeight-window.innerHeight;
+      progressEl.style.transform=`scaleX(${d>0?s/d:0})`;
+      const nav=$('.navbar'); if(nav){ nav.classList.toggle('scrolled', s>8); }
+    }
+    updateProgress(); window.addEventListener('scroll', updateProgress, {passive:true});
+
+    // Back-to-top visibility
+    const btt = $('#backToTop');
+    btt.addEventListener('click', ()=> window.scrollTo({ top:0, behavior:'smooth' }));
+    const heroTopSentinel = document.querySelector('header.hero');
+    if ('IntersectionObserver' in window) {
+      const ioBTT = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ btt.classList.toggle('show', !e.isIntersecting); }); }, {threshold:0});
+      if (heroTopSentinel) ioBTT.observe(heroTopSentinel);
+    } else { btt.classList.add('show'); }
+
+    // Smooth scroll + close mobile nav
+    document.addEventListener('click', (e)=>{
+      const link = e.target.closest('a.nav-link[href^="#"], a.btn[href^="#"]');
+      if (link) {
+        const id = link.getAttribute('href').slice(1);
+        const target = document.getElementById(id);
+        if(target){ e.preventDefault(); target.scrollIntoView({ behavior:'smooth', block:'start' }); }
+        const navEl = $('#navbarNav');
+        if (navEl) { const bsCol = bootstrap.Collapse.getOrCreateInstance(navEl, { toggle:false }); bsCol.hide(); }
+      }
+    });
+
+    // Active nav highlight
+    const sectionIds = ['about','expertise','projects','publications','testimonials','gallery','contact'];
+    const sections = sectionIds.map(id=> document.getElementById(id)).filter(Boolean);
+    const navLinks = $$('#navbarNav .nav-link');
+    if ('IntersectionObserver' in window) {
+      const secObs = new IntersectionObserver((entries)=>{
+        entries.forEach(e=>{
+          if (e.isIntersecting) {
+            navLinks.forEach(a=>{
+              const active = a.getAttribute('href') === '#' + e.target.id;
+              a.classList.toggle('active', active);
+              if(active){ a.setAttribute('aria-current','page'); } else { a.removeAttribute('aria-current'); }
+            });
+          }
+        });
+      }, { rootMargin:'-30% 0px -60% 0px', threshold: 0.1 });
+      sections.forEach(s=> s && secObs.observe(s));
+    }
+
+    // Contact form demo
+    $('#contactForm')?.addEventListener('submit', function(e){
+      e.preventDefault();
+      const form = e.currentTarget;
+      const guard = form.querySelector('[name="_guard"]');
+      if (!form.checkValidity() || (guard && guard.value)) { form.classList.add('was-validated'); return; }
+      $('#contactStatus').innerHTML = '<div class="alert alert-success">Thank you! Your message has been sent. (Demo)</div>';
+      form.reset(); form.classList.remove('was-validated');
+    });
+
+    // ===== Gallery lightbox (zoom + drag) =====
+    const lbModalEl = $('#lightboxModal');
+    const lbModal = new bootstrap.Modal(lbModalEl);
+    let galleryImgs = $$('#gallery .gallery-item');
+    const lbImg = $('#lightboxImage');
+    const lbCap = $('#lightboxCaption');
+    const btnPrev = $('#lightboxPrev');
+    const btnNext = $('#lightboxNext');
+    const stage = lbModalEl?.querySelector('.lightbox-stage');
+    let idx = 0, isZoomed=false, dragging=false, origin={x:0,y:0};
+
+    function resetZoom(){ isZoomed=false; lbImg.classList.remove('zoomed'); lbImg.style.transform=''; lbImg.style.cursor='zoom-in'; }
+    function setLightbox(i){
+      galleryImgs = $$('#gallery .gallery-item');
+      if(!galleryImgs.length) return;
+      idx = (i + galleryImgs.length) % galleryImgs.length;
+      const img = galleryImgs[idx];
+      lbImg.src = img.src;
+      lbCap.textContent = img.alt || '';
+      resetZoom();
+      lbModalEl.focus({preventScroll:true});
+    }
+    function toggleZoom(){
+      isZoomed=!isZoomed;
+      lbImg.classList.toggle('zoomed', isZoomed);
+      if(!isZoomed){ resetZoom(); return; }
+      lbImg.style.transform='scale(1.8) translate(0px, 0px)';
+      lbImg.style.cursor='grab';
+    }
+    // open
+    $('#gallery')?.addEventListener('click', (e)=>{
+      const img = e.target.closest('.gallery-item');
+      if(!img) return;
+      const i = galleryImgs.indexOf(img);
+      setLightbox(i);
+      lbModal.show();
+    });
+    // controls
+    btnPrev?.addEventListener('click', ()=> setLightbox(idx-1));
+    btnNext?.addEventListener('click', ()=> setLightbox(idx+1));
+    lbModalEl?.addEventListener('keydown', (e)=>{
+      if(e.key==='ArrowLeft') setLightbox(idx-1);
+      if(e.key==='ArrowRight') setLightbox(idx+1);
+      if(e.key==='Escape') lbModal.hide();
+    });
+    // zoom (dblclick or double-tap)
+    lbImg?.addEventListener('dblclick', toggleZoom);
+    lbImg?.addEventListener('touchstart', (function(){
+      let lastTap=0; return function(){ const now=Date.now(); if(now-lastTap<300){ toggleZoom(); } lastTap=now; };
+    })(), {passive:true});
+    // drag when zoomed
+    function onPointerDown(e){ if(!isZoomed) return; dragging=true; origin={x:e.clientX, y:e.clientY}; lbImg.style.cursor='grabbing'; }
+    function onPointerMove(e){
+      if(!dragging||!isZoomed) return;
+      const dx=e.clientX-origin.x; const dy=e.clientY-origin.y;
+      const m=/translate\(([-\d.]+)px,\s*([\-\d.]+)px\)/.exec(lbImg.style.transform)||[0,0,0];
+      const nx=(+m[1]||0)+dx; const ny=(+m[2]||0)+dy;
+      lbImg.style.transform=`scale(1.8) translate(${nx}px, ${ny}px)`;
+      origin={x:e.clientX,y:e.clientY};
+    }
+    function onPointerUp(){ dragging=false; lbImg.style.cursor=isZoomed?'grab':'zoom-in'; }
+    stage?.addEventListener('pointerdown', onPointerDown);
+    window.addEventListener('pointermove', onPointerMove);
+    window.addEventListener('pointerup', onPointerUp);
+
+    // Collapse toggle UX (projects/publications)
+    function freezeScrollFor(ms=150){
+      const y = window.scrollY;
+      requestAnimationFrame(()=> requestAnimationFrame(()=> window.scrollTo(0,y)));
+      if(ms){ setTimeout(()=> window.scrollTo(0,y), ms); }
+    }
+    function smartNudgeIntoView(anchorEl){
+      if(!anchorEl) return;
+      const rect = anchorEl.getBoundingClientRect();
+      if (rect.top < 72 || rect.top > window.innerHeight - 160){
+        const top = Math.max(0, window.scrollY + rect.top - 96);
+        window.scrollTo({ top, behavior:'smooth' });
+      }
+    }
+    $$('.details-btn, .pub-toggle').forEach(btn=>{
+      const sel = btn.getAttribute('data-bs-target');
+      const el = sel && document.querySelector(sel);
+      const card = btn.closest('.timeline-item, .card');
+      if(!el) return;
+      el.setAttribute('tabindex','-1');
+      btn.addEventListener('click', ()=> btn.classList.add('loading'));
+      el.addEventListener('show.bs.collapse', ()=>{ freezeScrollFor(); btn.textContent = btn.classList.contains('pub-toggle') ? 'View less' : 'Read less'; btn.setAttribute('aria-expanded','true'); });
+      el.addEventListener('hide.bs.collapse', ()=>{ freezeScrollFor(); btn.textContent = btn.classList.contains('pub-toggle') ? 'View more' : 'Read more'; btn.setAttribute('aria-expanded','false'); });
+      el.addEventListener('shown.bs.collapse', ()=> btn.classList.remove('loading'));
+      el.addEventListener('hidden.bs.collapse', ()=>{ btn.classList.remove('loading'); smartNudgeIntoView(card || btn); });
+    });
+
+    const toggleBtn = $('#toggleMore');
+    const more = $('#moreProjects');
+    const projectsSection = $('#projects .section-title');
+    if (toggleBtn && more) {
+      toggleBtn.addEventListener('click', ()=> toggleBtn.classList.add('loading'));
+      more.addEventListener('show.bs.collapse', ()=>{ freezeScrollFor(); toggleBtn.textContent='View less'; toggleBtn.setAttribute('aria-expanded','true'); });
+      more.addEventListener('hide.bs.collapse', ()=>{ freezeScrollFor(); toggleBtn.textContent='View more'; toggleBtn.setAttribute('aria-expanded','false'); });
+      more.addEventListener('shown.bs.collapse', ()=> toggleBtn.classList.remove('loading'));
+      more.addEventListener('hidden.bs.collapse', ()=>{ toggleBtn.classList.remove('loading'); smartNudgeIntoView(projectsSection || toggleBtn); });
+    }
+
+    // Resilient hero images: graceful fallback if any slide image fails
+    document.querySelectorAll('#heroCarousel .carousel-item img').forEach(img=>{
+      img.addEventListener('error', ()=>{
+        const slide = img.closest('.carousel-item');
+        if(slide){ slide.classList.add('fallback'); }
+        img.remove();
+      }, { once:true });
+    });
+
+    // Auto-slide to the RIGHT
+    const heroEl = $('#heroCarousel');
+    const hero = new bootstrap.Carousel(heroEl, { interval: false, pause: false, ride: false, wrap: true, touch: true, keyboard: true });
+    let autoId = null; const intervalMs = 4500;
+    const startAuto = () => { if(autoId) return; autoId = setInterval(()=> hero.prev(), intervalMs); };
+    const stopAuto  = () => { if(!autoId) return; clearInterval(autoId); autoId = null; };
+    startAuto();
+    document.addEventListener('visibilitychange', ()=> document.hidden ? stopAuto() : startAuto());
+
+    // Side CTAs positioning + visibility
+    const leftCTA=$('#ctaLeft'), rightCTA=$('#ctaRight');
+    function positionCTAs(){
+      const sec = $('#expertise');
+      const policy = $('#svcPolicy'); const urban = $('#svcUrban');
+      if(!leftCTA || !rightCTA || !sec || !policy || !urban) return;
+
+      const secRect = sec.getBoundingClientRect();
+      const polRect = policy.getBoundingClientRect();
+      const urbRect = urban.getBoundingClientRect();
+
+      const ctaW = leftCTA.offsetWidth || 50;
+      const secTop = secRect.top + window.scrollY;
+      const topLeft  = Math.max(0, (polRect.top + window.scrollY) - secTop);
+      const topRight = Math.max(0, (urbRect.top + window.scrollY) - secTop);
+
+      leftCTA.style.height  = Math.round(polRect.height) + 'px';
+      rightCTA.style.height = Math.round(urbRect.height) + 'px';
+
+      leftCTA.style.top  = topLeft + 'px';
+      leftCTA.style.left = Math.round((polRect.left - secRect.left) - ctaW) + 'px';
+      leftCTA.style.right = 'auto';
+
+      rightCTA.style.top  = topRight + 'px';
+      rightCTA.style.left = Math.round((urbRect.right - secRect.left)) + 'px';
+      rightCTA.style.right = 'auto';
+    }
+    function toggleCTAVisibility(){
+      if(!('IntersectionObserver' in window) || !leftCTA || !rightCTA) { leftCTA?.classList.add('show'); rightCTA?.classList.add('show'); return; }
+      const expContainer = document.querySelector('#expertise .container');
+      const io = new IntersectionObserver((entries)=> entries.forEach(e=>{
+        const show = e.isIntersecting;
+        leftCTA.classList.toggle('show', show);
+        rightCTA.classList.toggle('show', show);
+      }), { threshold:.15 });
+      if(expContainer) io.observe(expContainer);
+    }
+    positionCTAs(); toggleCTAVisibility();
+
+    let ctaTimer=null;
+    window.addEventListener('resize', ()=>{ clearTimeout(ctaTimer); ctaTimer=setTimeout(()=>{ positionCTAs(); }, 120); });
+    window.addEventListener('scroll', ()=>{ clearTimeout(ctaTimer); ctaTimer=setTimeout(()=>{ positionCTAs(); }, 60); });
+
+    // JSON-LD (Person)
+    const ld={ '@context':'https://schema.org', '@type':'Person', name:'Jeevan Thapa', jobTitle:'Environmental Expert', url:'https://example.com/', worksFor:{ '@type':'Organization', name:'Independent Consultant' }, knowsAbout:['Solid Waste Management','Policy','Circular Economy','Climate'], address:{ '@type':'PostalAddress', addressLocality:'Budhanilkantha', addressRegion:'Bagmati', addressCountry:'NP' } };
+    const s=document.createElement('script'); s.type='application/ld+json'; s.textContent=JSON.stringify(ld); document.head.appendChild(s);
+
+    // Accessibility: focus a button in the lightbox on open
+    const modal = document.getElementById('lightboxModal');
+    modal?.addEventListener('shown.bs.modal', ()=> modal.querySelector('.btn-light')?.focus());
+  });
+  </script>
+
+  <noscript>
+    <style>
+      #heroCarousel .carousel-item { display:block; }
+      #heroCarousel .carousel-control-prev,
+      #heroCarousel .carousel-control-next,
+      #heroCarousel .carousel-indicators { display:none !important; }
+    </style>
+  </noscript>
+</body>
+</html>
